@@ -1,0 +1,3 @@
+[submodule "external/EMUI"]
+	path = external/EMUI
+	url = https://github.com/musicmark/EMUI.git

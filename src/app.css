@@ -1,0 +1,55 @@
+:root {
+  --studio-surface-1: #141720;
+  --studio-surface-2: #1a1e2a;
+  --studio-surface-3: #242a3a;
+  --studio-hover: rgba(255, 255, 255, 0.06);
+  --studio-border: #2a3042;
+  --studio-text: #e6ebf5;
+  --studio-muted: #8f99b0;
+  --studio-accent: #5b8cff;
+  --font-sans: 'Pretendard', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Consolas', monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--studio-surface-1);
+  color: var(--studio-text);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2f3649;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #424c66;
+}

@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- EMUI Studio 사이드카 겸 CLI 도구: C# EMUI.Format 단일 구현을 JSON 입출력으로 노출합니다. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>emui-cli</AssemblyName>
+    <RootNamespace>EMUI.Cli</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>preview</LangVersion>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(EmuiPublishMode)' == 'singlefile'">
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <PublishTrimmed>true</PublishTrimmed>
+    <TrimMode>partial</TrimMode>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(EmuiPublishMode)' == 'aot'">
+    <PublishAot>true</PublishAot>
+    <StripSymbols>true</StripSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- EMUI.Format: EMUI 저장소 서브모듈 (external/EMUI) -->
+    <ProjectReference Include="..\..\external\EMUI\src\EMUI.Format\EMUI.Format.csproj" />
+  </ItemGroup>
+</Project>
