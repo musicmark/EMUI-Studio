@@ -3,7 +3,7 @@ name = "emui-studio"
 version = "0.2.0"
 description = "EMUI Studio — Visual UI Builder for ADOFAI MelonLoader EMUI Mods"
 authors = ["musicmark", "O5Kit authors (modlist-org)"]
-license = "LGPL-3.0-or-later"
+license = "MIT"
 edition = "2021"
 rust-version = "1.92"
 

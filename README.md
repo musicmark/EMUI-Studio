@@ -28,4 +28,6 @@ pnpm tauri:build    # NSIS 설치 프로그램
 
 ## 라이선스
 
-[LGPL-3.0-or-later](LICENSE) ([`COPYING`](COPYING) = GPL-3.0). EMUI와 같습니다.
+[MIT](LICENSE).
+
+서브모듈 `external/EMUI`(EMUI 저장소)는 그 저장소의 라이선스(LGPL-3.0-or-later)를 따릅니다.

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LGPL-3.0-or-later
+// SPDX-License-Identifier: MIT
 use serde::Serialize;
 use std::fs;
 use std::io::Write;
